@@ -1,6 +1,8 @@
 # shrinkcovmat
 Linear Shrinkage of the Sample Covariance Use shrinkcovmat (ShrinkCovMat) With (In) R Software
 
+https://www.youtube.com/watch?v=ElyJsoNX3TQ
+
 Olah Data Semarang
 
 WA: +6285227746673 (085227746673)
